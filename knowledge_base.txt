@@ -1,0 +1,94 @@
+PROCEDURA RESET PASSWORD
+
+Per effettuare il reset password è necessario:
+1. Verificare l’identità del cliente tramite dati anagrafici.
+2. Verificare eventuali ticket già aperti.
+3. Aprire ticket categoria ACCESS se necessario.
+4. Comunicare al cliente i tempi di gestione previsti.
+
+---
+
+PROCEDURA OTP
+
+Se il cliente non riceve il codice OTP:
+1. Verificare il numero di telefono associato all’account.
+2. Verificare eventuali anomalie di rete o blocchi temporanei.
+3. Invitare il cliente a riprovare dopo alcuni minuti.
+4. Se il problema persiste, aprire ticket categoria SECURITY.
+
+---
+
+PROCEDURA ESCALATION
+
+Le richieste considerate critiche devono:
+1. Essere identificate dall’operatore.
+2. Essere inoltrate entro 15 minuti al team specialistico.
+3. Essere accompagnate da una descrizione dettagliata del problema.
+4. Essere monitorate fino alla presa in carico.
+
+---
+
+GESTIONE TICKET
+
+Per ogni richiesta cliente:
+1. Identificare correttamente la categoria del ticket.
+2. Inserire informazioni complete e sintetiche.
+3. Allegare eventuali screenshot o dettagli utili.
+4. Verificare lo stato del ticket prima di creare duplicati.
+
+---
+
+SUPPORTO CHAT PRIVATA
+
+Gli operatori chat privata devono:
+1. Mantenere tempi di risposta rapidi.
+2. Utilizzare risposte standard approvate.
+3. Verificare il tono comunicativo.
+4. Escalare richieste tecniche quando necessario.
+
+---
+
+SUPPORTO CHAT PUBBLICA
+
+Per la gestione chat pubblica:
+1. Evitare condivisione dati sensibili.
+2. Reindirizzare informazioni personali su canali privati.
+3. Mantenere comunicazione professionale.
+4. Seguire linee guida aziendali.
+
+---
+
+SUPPORTO TELEFONICO
+
+Durante il supporto telefonico:
+1. Verificare l’identità del cliente.
+2. Registrare correttamente la richiesta.
+3. Consultare procedure operative aggiornate.
+4. Fornire tempistiche realistiche di gestione.
+
+---
+
+ONBOARDING NUOVE RISORSE
+
+Le nuove risorse devono:
+1. Accedere alla documentazione operativa.
+2. Consultare FAQ e procedure aggiornate.
+3. Affiancare operatori senior nelle prime attività.
+4. Utilizzare gli strumenti interni di knowledge sharing.
+
+---
+
+KNOWLEDGE MANAGEMENT
+
+La documentazione aziendale è organizzata in:
+- Procedure operative
+- FAQ interne
+- Linee guida commessa
+- Gestione ticket
+- Workflow escalation
+
+L’obiettivo del sistema AI interno è velocizzare:
+- recupero informazioni;
+- ricerca procedure;
+- supporto operativo;
+- standardizzazione processi.
